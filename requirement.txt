@@ -1,0 +1,13 @@
+langchain
+langchain_community
+ipykernel 
+python-dotenv
+bs4
+langchain-text-splitters
+langchain-openai
+chromadb
+langchain-community
+langchain_chroma
+sentence_transformers
+langchain_huggingface
+faiss-cpu
